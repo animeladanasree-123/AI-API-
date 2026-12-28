@@ -1,0 +1,213 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0b0b12;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 900px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #11111b;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  border-bottom: 1px solid #29293a;
+}
+
+.logo {
+  background: linear-gradient(135deg, #8b5cf6, #ec4899);
+  padding: 13px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+header h2 {
+  font-size: 18px;
+}
+
+header p {
+  color: #aaaabc;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.online {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.clear-btn {
+  margin-left: auto;
+  background: #29293a;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+main {
+  flex: 1;
+  overflow-y: auto;
+  padding: 25px;
+}
+
+.welcome {
+  text-align: center;
+  margin: 80px auto;
+}
+
+.welcome-icon {
+  font-size: 45px;
+  color: #a78bfa;
+  margin-bottom: 15px;
+}
+
+.welcome h1 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+.welcome p {
+  color: #9999ad;
+}
+
+.suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 30px;
+}
+
+.suggestion {
+  background: #202033;
+  border: 1px solid #38384d;
+  color: #ddd;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.suggestion:hover {
+  border-color: #a78bfa;
+}
+
+.message {
+  max-width: 80%;
+  padding: 14px 17px;
+  margin: 18px 0;
+  border-radius: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.user {
+  background: #6d45c5;
+  margin-left: auto;
+}
+
+.bot {
+  background: #222235;
+  border: 1px solid #38384d;
+  margin-right: auto;
+}
+
+.loading {
+  color: #a78bfa;
+  padding: 12px;
+}
+
+.input-area {
+  padding: 18px;
+  border-top: 1px solid #29293a;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  background: #202033;
+  padding: 8px;
+  border-radius: 14px;
+  border: 1px solid #39394e;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-size: 15px;
+  padding: 10px;
+}
+
+#sendBtn {
+  background: #8b5cf6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0 20px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+#sendBtn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.input-area > p {
+  color: #77778c;
+  text-align: center;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 14px;
+  }
+
+  main {
+    padding: 15px;
+  }
+
+  .welcome {
+    margin: 55px auto;
+  }
+
+  .welcome h1 {
+    font-size: 22px;
+  }
+
+  .message {
+    max-width: 95%;
+  }
+
+  .input-area {
+    padding: 12px;
+  }
+}
